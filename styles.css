@@ -1,0 +1,38 @@
+/*most properties colors,size(width,height),background,margin,padding,border,display,position,flexbox,grid,animation,transition,font-family,font-size,font-weight,text-align,text-decoration,box-shadow,z-index,overflow,opacity,cursor,visibility,float,clear,list-style,text-transform,line-height,letter-spacing,word-spacing,text-indent,white-space,clip,filter,transform,backface-visibility,perspective,user-select,pointer-events,responsive design*/
+@import url("https://fonts.googleapis.com/css2?family=Black+Ops+One&display=swap"); /*we import the font from google fonts and then we use it in the css file*/
+
+/*Colors*/
+h1 {
+  color: red; /*or #ff0000 or rgb(255,0,0,1(0-1 sets the transparency))*/
+  background-color: aquamarine;
+}
+
+/*width and height*/
+.Box{
+  /*in css u should not put fixed numbers it must be dynamic with % or vw or vh or em or rem instead of px*/
+  width: 100%;
+  max-width: 400vh;
+  /*height: 300px; avoid putting the height property because it will make the div not responsive,though u can put vh(viewport height) */
+  height: 50vh; /*an exception to the above rule because it will make the div responsive to the viewport height or the screen height*/
+  background-color: red;
+
+  /*Fonts*/
+  font-size: 16px;
+  font-weight: 600;
+  font-family:
+    black ops one,
+    sans-serif; /*we import fonts on google fonts and then we use it in the css file and we add another backup incase the browser doesnt support the first font*/
+
+  /*Borders*/
+  border-width: 4px;
+  border-style: solid;
+  border-color: black; /*or border: 4px solid black; to make code easier to read and shorter*/
+}
+
+/*Specificity*/
+/*Specificity is the order of importance of css selectors, the more specific the selector is the
+/*selectors*/
+.paragraph-1 {
+  color: red;
+}
+
