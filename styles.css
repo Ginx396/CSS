@@ -31,23 +31,112 @@ h1 {
 
 /*Specificity*/
 /*Specificity is the order of importance of css selectors, the more specific the selector is the
-/*selectors (ids are more specific and cant be the same)*/ 
+/*selectors (ids are more specific and cant be the same)*/
 
 #paragraph-2 {
   color: green;
 }
-.paragraph-1 { /*it will target ay class of paragraph-1 and it will override the p selector because it is more specific*/
+.paragraph-1 {
+  /*it will target ay class of paragraph-1 and it will override the p selector because it is more specific*/
   color: red;
 }
-p{
-    color: blue;
+p {
+  color: blue;
 }
 /*the box model is the way the browser calculates the width and height of an element, it is made up of 4 parts: content, padding, border and margin*/
-.Box2{
-    width:200px;
-    border: 1px, solid, red;
-    padding-top: 10px;
-    padding-left: 20px;
-    margin-top: 24px;
-    margin-left: 30px;
+.Box2 {
+  width: 200px;
+  border: 1px, solid, red;
+  padding-top: 10px;
+  padding-left: 20px;
+  margin-top: 24px;
+  margin-left: 30px;
+  /*or you can use the shorthand property for padding and margin*/
+  padding: 16px 32px 24px 48px; /*top right bottom left if they are the same values u just write that single value or put 26px 8px; will target up and bottom and 8px will target right and left*/
+  margin: 16px 32px 24px 48px; /*top right bottom left(same as padding comment*/
+  box-sizing: content-box; /*the default value of box-sizing is content-box, it means that the width and height of the element is calculated by the content only, if you want to include the padding and border in the width and height of the element you can use border-box*/
+  box-sizing: border-box; /*it means that the width and height of the element is calculated by the content, padding and border*/
 }
+/*advanced css properties(Display and position)*/
+/*CSS display values(block(start on new line take 100%eg <p>,,<h1-h6>,<div>,) inline(dont start on new line takes up necessary width and cannot set width eg <a>,<span>,<button>), inline-block, flex, grid, none)*/
+/*CSS position values(static(default value,follow normal flow of the page), relative(follows normal flow of page but can change position by using top,right,bottom,left), absolute(dont follow normal flow of the page,can be positioned relative to its nearest positioned ancestor), fixed, sticky)*/
+/*.title {
+  background-color: red;
+  position:relative; /*absolute and fixed position values will not work if the parent element is not positioned(relative,absolute,fixed) and using absolute the element will act on its own and not follow the other elements 
+  top: -10px;
+  left:10px;
+} we used this to test h4 title position values and we commented it out because we dont need it anymore*/
+
+.parent {
+  height: 200px;
+  background-color: red;
+  position: relative; /*if its postion sticky u set a top value to make it sticky and if its position fixed u set a top value to make it fixed*/
+}
+.child {
+  width: 64px;
+  height: 64px;
+  background-color: green;
+  position: absolute; /*(used to fix it to a certain place used in navigation bars)position fixed will position the element relative to the viewport and it will not move when the page is scrolled, position absolute will position the element relative to its nearest positioned ancestor*/
+  bottom: 0;
+  right: 0;
+}
+/*in position absolute it needs a relative parent to position itself, if there is no relative parent it will position itself relative to the body or the view port*/
+
+/*Media queries( a feature that allows to make our websites look good on all screen sizes)*/
+.Title {
+  font-size: 52px;
+}
+.para {
+  font-size: 24px;
+}
+
+@media (max-width: 768px) {
+  /*for tablets*/
+  .Title {
+    font-size: 42px;
+  }
+  .para {
+    font-size: 22px;
+  }
+}
+@media (max-width: 480px) {
+  /*for small smarphones*/
+  .Title {
+    font-size: 32px;
+  }
+  .para {
+    font-size: 20px;
+  }
+}
+
+/*pseudo classes and pseudo elements*/
+/*pseudo classes are used to define the special state of an element eg hover,active,focus*/
+button {
+  transition: 300ms; /*some styles need to be specifically put inside the element for them to work like transition is applied all the time instead of just hovering in and not working wen hovering out*/
+}
+
+button:hover {
+  background-color: red;
+  opacity: 40%; /*transparency*/
+  padding: 4px;
+}
+
+/*pseudo elemnts*(before and after::)*/
+.letter::before {
+  content: "Hey my name is ";
+  background-color: red;
+}
+
+/*Animation is a way to make an element move or change its properties over time, it is made up of keyframes and animation properties*/
+.letter{
+  transform: translateY(16px); 
+  animation: pointdown 1000ms infinite alternate-reverse; /*the animation will run for 1000ms and it will run infinitely and it will alternate between the keyframes and it will reverse the animation when it reaches the end of the keyframes*/
+}
+@keyframes pointdown{ /*pointdown is the name of the animation and it can be anything u want*/
+  0%{
+     transform: translateY(0)
+  }
+  100%{
+      transform: translateY(16px)
+  }
+};
