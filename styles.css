@@ -20,8 +20,7 @@ h1 {
   font-size: 16px;
   font-weight: 600;
   font-family:
-    black ops one,
-    sans-serif; /*we import fonts on google fonts and then we use it in the css file and we add another backup incase the browser doesnt support the first font*/
+    black ops one, sans-serif; /*we import fonts on google fonts and then we use it in the css file and we add another backup incase the browser doesnt support the first font*/
 
   /*Borders*/
   border-width: 4px;
