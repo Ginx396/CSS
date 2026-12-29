@@ -8,7 +8,7 @@ h1 {
 }
 
 /*width and height*/
-.Box{
+.Box {
   /*in css u should not put fixed numbers it must be dynamic with % or vw or vh or em or rem instead of px*/
   width: 100%;
   max-width: 400vh;
@@ -31,8 +31,23 @@ h1 {
 
 /*Specificity*/
 /*Specificity is the order of importance of css selectors, the more specific the selector is the
-/*selectors*/
-.paragraph-1 {
+/*selectors (ids are more specific and cant be the same)*/ 
+
+#paragraph-2 {
+  color: green;
+}
+.paragraph-1 { /*it will target ay class of paragraph-1 and it will override the p selector because it is more specific*/
   color: red;
 }
-
+p{
+    color: blue;
+}
+/*the box model is the way the browser calculates the width and height of an element, it is made up of 4 parts: content, padding, border and margin*/
+.Box2{
+    width:200px;
+    border: 1px, solid, red;
+    padding-top: 10px;
+    padding-left: 20px;
+    margin-top: 24px;
+    margin-left: 30px;
+}
