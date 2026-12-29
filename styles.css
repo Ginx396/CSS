@@ -140,3 +140,14 @@ button:hover {
       transform: translateY(16px)
   }
 };
+     /*BEM*/
+/*BEM(Block Element Modifier) is a naming convention for classes in HTML and CSS. It is used to create reusable components and code sharing in front-end development. The block is the outermost parent element, the element is a child of the block, and the modifier is a variation of the block or element.*/
+/*Block(standalone component an elemnt that doesnt rely on any other element)*/
+/*Element(parts of the block)*/
+/*Modifier(variations/modifications of blocks and elements)*/
+/* The naming method:block_element--modifier*/
+/*eg <div class="box">
+      <h2 class="box_title">text</h2>
+      <p class="box_paragraph">text</p>
+      <button class="box_button box_button--active">text</button>
+      </div>
